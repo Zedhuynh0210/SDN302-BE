@@ -2,6 +2,8 @@ import React from 'react'
 
 export const Test = () => {
   return (
-    <div>Test</div>
+    <div>
+        <p>Test, Hello</p>
+    </div>
   )
 }
